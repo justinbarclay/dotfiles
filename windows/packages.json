@@ -1,6 +1,6 @@
 {
   "$schema": "https://aka.ms/winget-packages.schema.2.0.json",
-  "CreationDate": "2026-11-11T12:49:07.153-00:00",
+  "CreationDate": "2026-11-30T13:56:42.111-00:00",
   "Sources": [
     {
       "Packages": [
@@ -147,9 +147,6 @@
           "PackageIdentifier": "Rem0o.FanControl"
         },
         {
-          "PackageIdentifier": "RubyInstallerTeam.RubyWithDevKit.3.3"
-        },
-        {
           "PackageIdentifier": "Rustlang.Rustup"
         },
         {
@@ -231,5 +228,5 @@
       }
     }
   ],
-  "WinGetVersion": "1.30.300"
+  "WinGetVersion": "1.30.310"
 }

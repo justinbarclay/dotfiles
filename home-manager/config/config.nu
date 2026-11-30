@@ -25,23 +25,6 @@ $env.config.cursor_shape.emacs = "line"
 $env.config.cursor_shape.vi_insert = "block"
 $env.config.cursor_shape.vi_normal = "underscore"
 
-# Bind the IDE completion menu to ctrl+n rather than the default ctrl+space.
-# Assignment merges into the defaults by name as of 0.115, so this replaces the
-# built-in entry rather than adding a second one.
-$env.config.keybindings = [{
-  name: ide_completion_menu
-  modifier: control
-  keycode: char_n
-  mode: [emacs vi_normal vi_insert]
-  event: {
-    until: [
-      { send: menu name: ide_completion_menu }
-      { send: menunext }
-      { edit: complete }
-    ]
-  }
-}]
-
 source ~/dotfiles/home-manager/config/custom.nu
 source ~/.config/starship/starship.nu
 source ~/.config/zoxide/init.nu

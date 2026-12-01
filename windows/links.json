@@ -17,6 +17,7 @@
     { "dest": "$USERPROFILE\\.config\\whkdrc", "src": "windows\\whkdrc" },
     { "dest": "$USERPROFILE\\.config\\whkd\\whkdrc", "src": "windows\\whkdrc" },
     { "dest": "$USERPROFILE\\.config\\starship.toml", "src": "home-manager\\config\\starship.toml" },
+    { "dest": "$APPDATA\\Zellij Contributors\\Zellij\\config\\config.kdl", "src": "home-manager\\config\\zellij.kdl" },
     { "dest": "$USERPROFILE\\.wslconfig", "src": "windows\\.wslconfig" },
     { "dest": "$USERPROFILE\\.config\\atuin\\config.toml", "src": "windows\\atuin-config.toml" },
     { "dest": "$USERPROFILE\\Documents\\WindowsPowerShell\\Microsoft.PowerShell_profile.ps1", "src": "windows\\Microsoft.PowerShell_profile.ps1" },

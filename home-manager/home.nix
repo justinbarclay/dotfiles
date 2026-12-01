@@ -97,6 +97,10 @@ in
       executable = false;
       source = ./config/.wezterm.lua;
     };
+    file.".config/zellij/config.kdl" = {
+      executable = false;
+      source = ./config/zellij.kdl;
+    };
 
     stateVersion =
       "26.11"; # To figure this out you can comment out the line and see what version it expected.

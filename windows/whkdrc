@@ -22,6 +22,9 @@ f20 + s     : komorebic toggle-window-container-behaviour
 f20 + r     : komorebic flip-layout horizontal
 f20 + space : komorebic promote-swap
 
+# Toggle Stack (unstack the focused stack, or stack every window on the workspace)
+f20 + shift + s : nu $Env:USERPROFILE/.config/komorebi/toggle-stack.nu
+
 # Cycle Workspace Layout (Rows -> BSP -> Columns -> Floating -> ...)
 f20 + t         : nu $Env:USERPROFILE/.config/komorebi/cycle-layout.nu next
 f20 + shift + t : nu $Env:USERPROFILE/.config/komorebi/cycle-layout.nu previous

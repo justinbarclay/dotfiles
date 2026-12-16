@@ -1,6 +1,6 @@
 {
   "$schema": "https://aka.ms/winget-packages.schema.2.0.json",
-  "CreationDate": "2026-11-30T13:56:42.111-00:00",
+  "CreationDate": "2026-12-16T10:02:11.940-00:00",
   "Sources": [
     {
       "Packages": [
@@ -228,5 +228,5 @@
       }
     }
   ],
-  "WinGetVersion": "1.30.310"
+  "WinGetVersion": "1.30.320"
 }

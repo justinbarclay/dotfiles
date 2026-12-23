@@ -522,6 +522,9 @@ in
       subagent-driven-development.enable = true;
       using-superpowers.enable = true; # this is the most important skill to enable for all agents, as it allows them to use the Superpowers tool for enhanced capabilities
     };
+    customSkills = lib.mapAttrs
+      (name: _: { source = ./skills + "/${name}"; })
+      (lib.filterAttrs (_: type: type == "directory") (builtins.readDir ./skills));
   };
   home.packages = with pkgs;
     [
